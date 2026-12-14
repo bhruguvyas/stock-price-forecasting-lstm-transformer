@@ -199,7 +199,7 @@ OS           : Linux 6.6.113+
 ## 👤 Author
 
 **Bhrugu Vyas**  
-Senior Data Analyst - JP Morgan Chase    
+Senior Quant Analytics Associate (AVP), Fraud Analytics — JPMorgan Chase  
 MTech AI/ML — BITS Pilani
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/bhruguvyas/)
